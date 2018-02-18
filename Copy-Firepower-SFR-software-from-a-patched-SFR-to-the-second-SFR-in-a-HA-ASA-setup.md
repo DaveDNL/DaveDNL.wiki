@@ -1,6 +1,6 @@
 When you have ASA's running in a HA cluster (classic ASA) and you have to perform the installation of the SFR modules over a thin WAN connection it can take very long before you have installed and upgraded both SFR's to the correct patch level. With this article I want to show you how you can copy the patches from the SFR that was installed / patched already by means of the LAN connection between both ASA's.<br>
 
-**Note; This method was developed by myself and officially not supported by Cisco.**<br>
+**Note; This method was developed by myself and officially not supported by Cisco. It has been tested with SFR versions 5.4.x and 6.1.x**<br>
 
 ### Setup the already configured/patched SFR as a SFTP server
 
