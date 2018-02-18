@@ -32,7 +32,7 @@ Connect to the SFR that is running as SFTP server and go into "expert" mode.<br>
 `sudo vi /etc/ssh/sshd_config`<br>
 
 Uncomment the line; `Subsystem   sftp    /usr/libexec/sftp-server`<br>
-Remove the line; `Subsystem sftp internal-sftp` and write the changes to the file<br>
+Remove the line; `Subsystem sftp internal-sftp` and write the changes to the file.<br>
 
 Find the sshd pid; `ps -ax | grep sshd`<br>
 Now kill the SSH process with `sudo kill -HUP [PID, see above step]`<br>
