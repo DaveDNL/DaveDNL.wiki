@@ -1,0 +1,1 @@
+After my previous post, "configuring the Unifi controller on Debian 8", I have received some questions about setting up the controller in one IP subnet and having the AP in a different subnet and how to do this. The good news is that it is possible and it is pretty straight forward to. Ubiquiti calls this “L3-adoption”.
