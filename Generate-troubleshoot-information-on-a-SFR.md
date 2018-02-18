@@ -1,4 +1,4 @@
-In a classic ASA setup with Firepower enabled, it can sometimes be more convenient to generate the troubleshoot information on the SFR then to do generate it from the Firepower Management Center.<br>
+In a classic ASA setup with Firepower enabled, it can sometimes be more convenient to generate the troubleshoot information on the SFR then to generate it from the Firepower Management Center.<br>
 
 To do this first connect to the SFR by means of SSH.<br>
 From the console give the following command;<br>
