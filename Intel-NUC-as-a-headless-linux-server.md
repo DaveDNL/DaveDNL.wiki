@@ -3,6 +3,9 @@ Recently I purchased an Intel NUC NUC5CPYH to replace my Raspberry Pi. This mode
 You can install a SSD drive in the bottom of the box. In my case I took a [Kingston 60Gb SSD](http://www.kingston.com/en/ssd/consumer/sv300s3). Just be carefull when you open the NUC since the bottom plate is connected with wires for power and data.  The disk can have a maximum thickness of 9,5mm. Basicly you just slide in the disk in it’s holder and that is it. Well designed Intel!
 
 I’ve installed Ubuntu 16.04TLS i386 on my NUC. All hardware including the WiFi adapter is being recognised.
+
+### Going headles
+
 I’ve stumbled on only a tiny problem (and lots of NUC enthousiasts with me); You can not let the NUC run headless…
 
 To overcome this problem I’ve purchased a plug from [Amazon](http://www.amazon.de/dp/B00FLZXGJ6/ref=pe_386171_130884501_TE_item_image) that simulates a screen connected to the HDMI port. It seems that Mac Mini’s have the same issue.
