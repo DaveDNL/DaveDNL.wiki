@@ -12,8 +12,8 @@ The following output is shown;<br>
 `The troubleshoot option code specified is ALL.`<br>
 
 
-`Troubleshooting information successfully created at /var/common/results-05-16-2017--102609.tar.gz`<br>
+`Troubleshooting information successfully created at /var/common/results-02-18-2018--102609.tar.gz`<br>
 
 Go into "expert" mode and use SCP to send the troubleshoot file to a jumphost.<br>
 
-`sudo scp /var/common/results-05-16-2017--102609.tar.gz [user]@[hostname jumphost]:/home/[your username]/`
+`sudo scp /var/common/results-02-18-2018--102609.tar.gz [user]@[hostname jumphost]:/home/[your username]/`
