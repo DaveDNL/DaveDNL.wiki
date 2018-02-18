@@ -38,6 +38,17 @@ Find the sshd pid; `ps -ax | grep sshd`<br>
 Now kill the SSH process with `sudo kill -HUP [PID, see above step]`<br>
 The SSH process will be re-spawned automatically.
 
+### Installing the patches
+
+It can be that you have to correct the file permissions on the copied patches first. This seems to be the case with SFR version 5.4.x<br>
+Do this with CHOWN/CHMOD.<br>
+To install patches that were copied with this method use the following command in "expert" mode;<br>
+
+`sudo install_update.pl /var/sf/updates/Cisco_Network_Sensor_Patch-xxxxxxx.sh`<br>
+
+!! Always follow the upgrade path recommended by Cisco !!
+
+
 
 
 
