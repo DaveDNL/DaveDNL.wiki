@@ -12,20 +12,26 @@ If you run an ASA in cluster mode (HA), the SFR modules are monitored by the ASA
 If you want to prevent a fail-over during the upgrade process, the SFR modules should be taken out of fail-over monitoring.<br>
 <br>
 
-`!`<br>
-`conf t`<br>
-`no monitor-interface service-module`<br>
+```
+!
+conf t
+no monitor-interface service-module
+```
 
 ### Start the install of the SFR
 Issue the following commands;<br>
 
-`sw-module module sfr recover configure image disk0:/asasfr-5500x-boot-6.1.0-330.img`<br>
-`sw-module module sfr recover boot`<br>
+```
+sw-module module sfr recover configure image disk0:/asasfr-5500x-boot-6.1.0-330.img
+sw-module module sfr recover boot
+```
 
 With the commands below you can keep an eye on the boot process;<br>
 
-`debug module-boot`<br>
-`show module sfr log console`<br>
+```
+debug module-boot
+show module sfr log console
+```
 
 This gives output of the SFR console.<br>
 Once the boot sequence has been completed connect to the SFR by issuing;<br>
@@ -68,8 +74,9 @@ The following steps will guide you through the download process.<br>
 -	Enter Expert mode by typing "expert".<br>
 
 Now start the RSync download of the (first) patch with the following command;<br>
-
-`sudo rsync --bwlimit=60 --progress --append --partial [username]@[ip address jumphost]:/var/www/html/software/Cisco_Network_Sensor_Patch-6.1.0.5-45.sh /var/sf/updates/`<br>
+```
+sudo rsync --bwlimit=60 --progress --append --partial [username]@[ip address jumphost]:/var/www/html/software/Cisco_Network_Sensor_Patch-6.1.0.5-45.sh /var/sf/updates/
+```
 
 The "- - bwlimit" option is the bandwidth limitation in kbytes per second.<br>
 1 Megabit/s = 125 Kilobytes per second.<br>
