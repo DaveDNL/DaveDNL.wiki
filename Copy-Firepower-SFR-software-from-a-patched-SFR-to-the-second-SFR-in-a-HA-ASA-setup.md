@@ -7,8 +7,10 @@ When you have ASA's running in a HA cluster (classic ASA) and you have to perfor
 Connect to the SFR that is already patched and running on the required patch level.<br>
 Go into "expert" mode. <br>
 
-`sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.backup`<br>
-`sudo vi /etc/ssh/sshd_config`<br>
+```
+sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.backup
+sudo vi /etc/ssh/sshd_config
+```
 
 Now comment-out the following line; `;Subsystem   sftp    /usr/libexec/sftp-server`<br>
 Add the following line; `Subsystem sftp internal-sftp` and write the changes to the file.<br>
