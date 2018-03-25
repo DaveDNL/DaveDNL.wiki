@@ -83,3 +83,7 @@ If you see 17:30200000a, the OTP has been successfully reconfigured. Shut down y
 sudo halt
 ```
 Once the Raspberry Pi is completely shut down, remove the MicroSD leaving only the USB Flash drive. Reconnect the power and the Raspberry Pi will restart from the USB Flash drive.
+
+### Not a command-line hero?
+If you are not feeling comfortable writing images on the command-line, there is a good alternative.
+Check out [Apple-Pi Baker](https://www.tweaking4all.com/downloads/raspberrypi/ApplePi-Baker.zip)
