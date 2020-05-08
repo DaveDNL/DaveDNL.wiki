@@ -12,7 +12,7 @@ sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.backup
 sudo vi /etc/ssh/sshd_config
 ```
 
-Now comment-out the following line; `;Subsystem   sftp    /usr/libexec/sftp-server`<br>
+Now comment-out the following line; `#Subsystem   sftp    /usr/libexec/sftp-server`<br>
 Add the following line; `Subsystem sftp internal-sftp` and write the changes to the file.<br>
 
 Find the sshd pid; `ps -ax | grep sshd`<br>
