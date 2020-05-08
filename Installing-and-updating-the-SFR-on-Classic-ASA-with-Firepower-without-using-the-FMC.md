@@ -1,6 +1,6 @@
 Upgrading the SFR's from the base version to the required patch level can be performed by means of the Firepower Management Center (FMC). The downside of using the FMC is that locations with limited bandwidth will experience a poor performance since the line gets flooded with update traffic. This wiki describes an upgrade method that makes use of the CLI and enables the engineer to limit the bandwidth usage of the software download.<br>
 
-**Note; This method was developed by myself and officially not supported by Cisco. It has been tested with SFR versions 5.4.x and 6.1.x**<br>
+**Note; This method was developed by myself and officially not supported by Cisco. It has been tested with SFR versions 5.4.x till 6.4.x**<br>
 
 ### Before you get started
 * A HTTP server that offers the base SFR version; asasfr-sys-6.1.0-330.pkg
